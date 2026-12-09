@@ -1,0 +1,72 @@
+## 🚀 Day 31 of 90 Days of Reinforcement Learning  
+### **Topic: Multi-Agent Reinforcement Learning (MARL)**
+
+From today, I’m moving beyond single-agent settings into **Multi-Agent Reinforcement Learning (MARL)** — where **multiple agents learn and interact in the same environment**.
+
+Instead of one agent vs environment, we now have:  
+> **Many agents, many policies, one shared world.**
+
+---
+
+## 🧠 What is MARL?
+
+In MARL, each agent:
+- Observes part of the environment  
+- Takes actions simultaneously  
+- Affects the environment *and other agents*  
+- Learns while others are also learning  
+
+This makes the environment **non-stationary** — one of the biggest challenges in RL.
+
+---
+
+## 🔍 Why MARL is fundamentally harder than single-agent RL
+
+• The environment keeps changing (because other agents learn)  
+• Credit assignment becomes difficult  
+• Coordination and communication emerge  
+• Game-theoretic behavior appears  
+• Exploration becomes exponentially harder  
+
+---
+
+## 🌍 Where MARL is used
+
+MARL is essential for real-world systems like:
+
+- Drone swarms  
+- Robot teams  
+- Autonomous traffic systems  
+- Multi-robot navigation  
+- Economics & auctions  
+- Games (StarCraft, Poker, football)  
+
+---
+
+## ⚖️ Two Main MARL Settings
+
+### 1️⃣ Cooperative  
+Agents share a common goal  
+→ e.g., swarm robots carrying an object
+
+### 2️⃣ Competitive  
+Agents have conflicting goals  
+→ e.g., self-play, adversarial games
+
+(There’s also mixed: cooperative + competitive)
+
+---
+
+## 🧠 Big Picture
+
+Single-agent RL learns **how to act**.  
+Multi-agent RL learns **how to coexist, coordinate, compete, and cooperate**.
+
+This is where RL starts to resemble **real intelligence systems**.
+
+---
+
+📌 *Compilation of my daily RL learnings:*  
+🔗 https://github.com/SalmanEunus27/90-Days-of-Reinforcement-Learning-journey  
+
+#ReinforcementLearning #MultiAgentRL #MARL #DeepRL #AI #MachineLearning #90DaysOfRL #AutonomousSystems  
