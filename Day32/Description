@@ -1,0 +1,82 @@
+## 🚀 Day 32 of 90 Days of Reinforcement Learning  
+### **Topic: Centralized Training, Decentralized Execution (CTDE)**
+
+Yesterday (Day 31), we introduced **Multi-Agent Reinforcement Learning (MARL)**.
+
+Today we cover one of the most important frameworks in MARL:
+
+> 🎯 **Centralized Training, Decentralized Execution (CTDE)**
+
+---
+
+## 🧠 The Core Problem in MARL
+
+In multi-agent systems:
+- Each agent has limited observations  
+- Other agents are learning simultaneously  
+- The environment becomes non-stationary  
+
+So how do we stabilize learning?
+
+---
+
+## 💡 The CTDE Idea
+
+### 🔹 During Training (Centralized)
+Agents:
+- Have access to **global state information**
+- May observe other agents’ actions
+- Use shared critics or joint value functions
+
+This improves:
+- Stability
+- Credit assignment
+- Coordination
+
+---
+
+### 🔹 During Execution (Decentralized)
+Each agent:
+- Acts using only **its local observation**
+- Cannot see other agents' internal states
+- Operates independently
+
+This makes the system scalable and realistic.
+
+---
+
+## ⚙️ Why CTDE Works
+
+✔ Uses extra information during learning  
+✔ Handles non-stationarity  
+✔ Encourages coordination  
+✔ Still deployable in real-world decentralized systems  
+
+---
+
+## 📌 Popular CTDE Algorithms
+
+- **MADDPG** (Multi-Agent DDPG)  
+- **QMIX**  
+- **VDN (Value Decomposition Networks)**  
+- COMA (Counterfactual Multi-Agent Policy Gradients)
+
+---
+
+## 🌍 Real-World Applications
+
+- Autonomous traffic control  
+- Multi-robot warehouse systems  
+- Drone fleet coordination  
+- Strategic games like StarCraft  
+
+---
+
+## 🧠 Big Insight
+
+CTDE is powerful because:
+
+> 🏫 Train together.  
+> 🚀 Act independently.
+
+It bridges the gap between **theoretical coordination** and **practical deployment**.
